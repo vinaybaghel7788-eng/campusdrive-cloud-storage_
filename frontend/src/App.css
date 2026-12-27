@@ -1,0 +1,168 @@
+
+/* Main application background */
+#root > div {
+  min-height: 100vh !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  padding: 35px 24px !important;
+  background: #f4f7fb !important;
+  font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+}
+
+/* Main dashboard */
+#root > div > div {
+  width: 100% !important;
+  max-width: 1100px !important;
+  padding: 32px !important;
+  margin: 0 auto !important;
+  background: #ffffff !important;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 30px rgba(30, 50, 90, 0.07) !important;
+}
+
+/* Login form */
+#root > div > form {
+  width: 100% !important;
+  max-width: 420px !important;
+  padding: 38px !important;
+  margin: 60px auto !important;
+  border: 1px solid #e5eaf2;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 35px rgba(30, 50, 90, 0.09) !important;
+}
+
+#root > div > form h1 {
+  color: #2563eb;
+  text-align: center;
+}
+
+#root > div > form p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+/* Dashboard headings */
+#root > div > div > h1 {
+  color: #2563eb;
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+#root > div > div > h2 {
+  margin-top: 25px;
+  margin-bottom: 8px;
+  color: #172033;
+}
+
+#root > div > div > h3 {
+  color: #24334d;
+}
+
+#root > div > div > p {
+  color: #64748b;
+}
+
+/* Section dividers */
+hr {
+  border: 0;
+  border-top: 1px solid #e8edf4;
+  margin: 28px 0;
+}
+
+/* Forms and inputs */
+input, select {
+  border: 1px solid #d8e0eb !important;
+  border-radius: 9px !important;
+  background: #ffffff;
+  color: #172033;
+  padding: 12px !important;
+  max-width: 100%;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input[type="file"] {
+  background: #ffffff;
+  padding: 12px !important;
+}
+
+/* Buttons */
+button {
+  border-radius: 8px !important;
+  font-weight: 600;
+  min-height: 36px;
+}
+
+button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Workspace cards */
+#root > div > div > div:has(> h3) {
+  border-radius: 12px !important;
+  border-color: #dce5f0 !important;
+}
+
+/* Storage and upload panels */
+#root > div > div > div:has(> h3) {
+  transition: box-shadow 0.2s ease;
+}
+
+/* File cards */
+#root > div > div > div:has(> strong) {
+  background: #ffffff !important;
+  border: 1px solid #e1e8f1 !important;
+  border-radius: 12px !important;
+  padding: 18px !important;
+  margin-bottom: 14px !important;
+  box-shadow: 0 3px 12px rgba(30, 50, 90, 0.04);
+}
+
+#root > div > div > div:has(> strong) > strong {
+  display: block;
+  color: #172033;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Version history panel */
+#root > div > div > div:has(> strong) div:has(> strong) {
+  border-radius: 9px;
+}
+
+/* Messages */
+#root > div > div > p:last-of-type {
+  overflow-wrap: anywhere;
+}
+
+/* Responsive layout */
+@media (max-width: 700px) {
+  #root > div {
+    padding: 12px !important;
+  }
+
+  #root > div > div {
+    padding: 18px !important;
+    border-radius: 12px !important;
+  }
+
+  #root > div > form {
+    margin: 25px auto !important;
+    padding: 24px !important;
+  }
+
+  #root > div > div > h1 {
+    font-size: 26px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
